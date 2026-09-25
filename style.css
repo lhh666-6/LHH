@@ -1,0 +1,195 @@
+/* ------------------------------------------------------------------
+   Minimal academic homepage stylesheet
+   Light background, system fonts, single content column, no animation.
+   ------------------------------------------------------------------ */
+
+:root {
+  --text: #202124;
+  --muted: #5f6368;
+  --link: #1a4f8a;
+  --rule: #e4e6e8;
+  --max-width: 860px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0 24px;
+  background: #ffffff;
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.page {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 56px 0 40px;
+}
+
+/* ---------------------------- header ---------------------------- */
+
+.header {
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--rule);
+  margin-bottom: 36px;
+}
+
+.name {
+  margin: 0 0 4px;
+  font-size: 2.1rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1.25;
+}
+
+.affiliation {
+  margin: 0 0 6px;
+  font-size: 1.05rem;
+  color: var(--text);
+}
+
+.email {
+  margin: 0;
+  color: var(--muted);
+  word-break: break-word;
+}
+
+/* ---------------------------- sections -------------------------- */
+
+.section {
+  margin: 0 0 34px;
+}
+
+.section h2 {
+  margin: 0 0 12px;
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.section p {
+  margin: 0 0 10px;
+}
+
+.section p:last-child {
+  margin-bottom: 0;
+}
+
+/* ---------------------------- lists ----------------------------- */
+
+.plain-list {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.plain-list li {
+  margin-bottom: 4px;
+}
+
+.interests {
+  columns: 2;
+  column-gap: 40px;
+}
+
+/* --------------------------- projects --------------------------- */
+
+.project {
+  margin-bottom: 22px;
+}
+
+.project:last-child {
+  margin-bottom: 0;
+}
+
+.project h3 {
+  margin: 0 0 2px;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.meta {
+  margin: 0 0 6px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.edu-line {
+  margin: 0 0 2px;
+}
+
+/* ---------------------------- links ----------------------------- */
+
+a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+a:hover,
+a:focus {
+  text-decoration: underline;
+}
+
+.links {
+  list-style: none;
+  padding-left: 0;
+}
+
+/* ---------------------------- footer ---------------------------- */
+
+.footer {
+  margin-top: 44px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.footer p {
+  margin: 0;
+}
+
+/* --------------------------- responsive ------------------------- */
+
+@media (max-width: 600px) {
+  body {
+    padding: 0 18px;
+    font-size: 15.5px;
+  }
+
+  .page {
+    padding: 34px 0 28px;
+  }
+
+  .name {
+    font-size: 1.7rem;
+  }
+
+  .header {
+    margin-bottom: 28px;
+  }
+
+  .interests {
+    columns: 1;
+  }
+}
+
+@media print {
+  body {
+    padding: 0;
+    font-size: 12pt;
+  }
+
+  .page {
+    max-width: none;
+    padding: 0;
+  }
+}
